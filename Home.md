@@ -1,1 +1,1 @@
-Welcome to the DataGeneration wiki!
+Our wiki lives as a GitHub Pages site at: https://eduarddranca.github.io/DataGeneration/.
